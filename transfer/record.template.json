@@ -1,0 +1,28 @@
+{
+  "ticket": "",
+  "lock": "",
+  "target_start": "",
+  "outcome": "",
+  "notes": "",
+  "audit_file": "",
+  "audit_sha256": "",
+  "trace_file": "",
+  "trace_sha256": "",
+  "shared_calibration": {
+    "purge_scrap_g": null,
+    "consumables_usd": null,
+    "compute_usd": null
+  },
+  "cost": {
+    "cal_labor_min": null,
+    "design_min": null,
+    "target_labor_min": null,
+    "cal_print_min": null,
+    "target_print_min": null,
+    "cal_g": null,
+    "target_g": null,
+    "purge_scrap_g": null,
+    "consumables_usd": null,
+    "compute_usd": null
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "process":"planar material extrusion, unfilled PLA only",
+  "orientation":"as exported, long axis +X, bed XY, no rotation, no scale",
+  "nozzle_mm":0.4,"layer_mm":0.2,"first_layer_mm":0.2,"line_mm":0.4,
+  "walls":3,"fill_percent":100,"solid_lines_degrees":[0,90],
+  "first_layer_speed_mm_s":20,"speed_mm_s":35,"fan_percent_after_layer_3":100,
+  "nozzle_C":210,"bed_C":60,"supports":false,"brim":false,
+  "seam":"at back of tab where possible","adaptive_layers":false,
+  "placement":"center of plate, same machine profile, dry spool and plate throughout"
+}

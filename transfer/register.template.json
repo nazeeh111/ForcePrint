@@ -1,0 +1,13 @@
+{
+  "id": "",
+  "shop": "",
+  "printer_serial": "",
+  "lot": "",
+  "profile_sha256": "",
+  "fabricator": "",
+  "assessor": "",
+  "method": "scalar",
+  "challenge": "pair",
+  "source": "physical",
+  "request_author": ""
+}

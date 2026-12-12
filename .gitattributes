@@ -1,0 +1,8 @@
+# Preserve the source and CSV byte streams committed in the forecast seals.
+* -text
+*.stl binary
+*.png binary
+*.pdf binary
+
+*.step -whitespace
+*.csv whitespace=cr-at-eol

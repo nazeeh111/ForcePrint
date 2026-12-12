@@ -1,0 +1,13 @@
+{
+  "id": "demo",
+  "shop": "demo",
+  "printer_serial": "demo",
+  "lot": "demo",
+  "profile_sha256": "8e7b0c5cfc2cb4ceb52349cd64b0934f08f120ecfbae0fe12ee08da724f60280",
+  "fabricator": "demo",
+  "assessor": "demo-only",
+  "method": "bounded",
+  "challenge": "pair",
+  "source": "simulation",
+  "request_author": "demo"
+}

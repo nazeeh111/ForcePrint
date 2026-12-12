@@ -1,0 +1,6 @@
+{
+  "curve_mm_N": [[0,0],[0.5,0.35],[1,0.70],[1.5,1.05],[2,1.40]],
+  "envelope_mm": [70,16,3.2],
+  "material": {"name":"PLA","max_strain":0.006,"min_thickness_mm":1.6,"max_volume_mm3":2050},
+  "widths_mm": [6,8,10,12]
+}

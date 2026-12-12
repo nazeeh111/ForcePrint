@@ -1,0 +1,100 @@
+{
+  "drift": 0.05,
+  "chosen": [
+    [
+      32,
+      6,
+      2.0
+    ],
+    [
+      32,
+      10,
+      3.2
+    ],
+    [
+      52,
+      6,
+      3.0
+    ]
+  ],
+  "strokes": [
+    [
+      0.805,
+      1.61
+    ],
+    [
+      0.28,
+      0.56
+    ],
+    [
+      1.0,
+      2.0
+    ]
+  ],
+  "best": [
+    {
+      "gs": [
+        [
+          32,
+          10,
+          2.2
+        ]
+      ],
+      "volume": 1567.2000000000003,
+      "readings": 2,
+      "eligible": true,
+      "overlapping": 376,
+      "risk": 62671,
+      "affected": 411
+    },
+    {
+      "gs": [
+        [
+          32,
+          6,
+          1.6
+        ],
+        [
+          32,
+          10,
+          2.6
+        ]
+      ],
+      "volume": 3258.4,
+      "readings": 4,
+      "eligible": true,
+      "overlapping": 96,
+      "risk": 4256,
+      "affected": 445
+    },
+    {
+      "gs": [
+        [
+          32,
+          6,
+          2.0
+        ],
+        [
+          32,
+          10,
+          3.2
+        ],
+        [
+          52,
+          6,
+          3.0
+        ]
+      ],
+      "volume": 4516.0,
+      "readings": 6,
+      "eligible": true,
+      "overlapping": 65,
+      "risk": 364,
+      "affected": 56
+    }
+  ],
+  "pairs": 2556,
+  "queries": 504,
+  "prior_risk": 1023958,
+  "eligible": 4517
+}

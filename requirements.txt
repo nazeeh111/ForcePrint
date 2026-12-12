@@ -1,0 +1,3 @@
+# Optional export and publication tools. Core study uses only the standard library.
+build123d==0.13.0
+reportlab==4.4.9

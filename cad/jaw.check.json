@@ -1,0 +1,17 @@
+{
+  "mm": [
+    16.0,
+    64.0,
+    10.0
+  ],
+  "step_mm3": 9764.834111144532,
+  "stl_mm3": 9764.883349276046,
+  "solids": 1,
+  "geometry": null,
+  "sha256": {
+    "jaw.step": "6adb8cc04659ca4231a93f3591679ad83974f831226c397c78eacadb0e6b90aa",
+    "jaw.stl": "20d6c2e4be14f6a99dffcbf8d1867f5ff32cbd95a0f0e88fdd44151794306f0e",
+    "cad_model.py": "bcddb318a0d7ac5ce9dfbf07c7c1c8f04fe72640f3c12b3505ea1e17b2f53e01",
+    "forceprint.py": "bd535e498f6649d72589c930056b3e3df46d651049593319edbf17a30ec7a06d"
+  }
+}

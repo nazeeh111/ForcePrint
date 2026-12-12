@@ -1,0 +1,22 @@
+# Only synthetic or published research inputs belong in this repository.
+private/
+.work/
+.stackplus-review/
+.agents/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.env
+.env*
+*.gcode
+*.3mf
+*.log
+*.aux
+*.out
+*.synctex.gz
+*.zip
+
+# Local research history and independent review packets
+/archive/
+/review/

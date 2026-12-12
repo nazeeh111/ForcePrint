@@ -1,0 +1,500 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,url}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1em}
+\newcommand{\mm}{\,\mathrm{mm}}
+\newcommand{\N}{\,\mathrm{N}}
+\newcommand{\vol}{\,\mathrm{mm}^3}
+\newcommand{\calset}{\mathcal{C}}
+\newcommand{\modelset}{\mathcal{W}}
+\newcommand{\grid}{\mathcal{G}}
+\newcommand{\err}{\mathcal{E}}
+\pagestyle{plain}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Limits of One-Print Calibration\\[4pt] for Low-Force Flexures\par}
+\end{center}
+\begin{abstract}
+Can six force readings on a single printed object specify a different
+cantilever on an unfamiliar printer? We pose transfer as a decision under
+partial identification. We enumerate 210,575 feasible calibration designs
+and count pairs of processes whose readings can coincide while their target
+responses demand incompatible decisions. In a library of 144 processes the
+selected object reduces pair--geometry conflicts from 26,726 to 2,268
+relative to an earlier design, yet increases the number of geometries
+affected. Across 96 virtual assignments a single stiffness multiplier
+achieves 78 first-target successes within a 10\% tolerance. Requiring a
+supported uncertainty interval reduces that count to 44. A constructed
+unobserved width effect defeats even a seemingly well-supported prediction.
+Published measurements permit restricted retrospective checks. Independent
+fabrication, human comparison and shop-selected transfer remain open.
+\end{abstract}
+
+\section{What a calibration must establish}
+A shop requests a force at each displacement, specifies an available volume
+and chooses a material. A designer may print one connected object, load it
+at two travel levels on each of three fingers, then submit at
+most one target. A refusal consumes the calibration budget. A failed build
+cannot be replaced. We study quasi-static downward loading of flat, unfilled
+polylactic acid (PLA) cantilevers for noncritical bench demonstrations.
+
+Work on printed helical springs illustrates the value of mapping editable
+geometry to behavior~\cite{he}. Material-extrusion research highlights
+process dependence and anisotropy~\cite{dreams}. Here the decision is which
+geometry, if any, to issue when several process descriptions explain all
+available data. Even exact agreement on a calibration object need not
+imply agreement on an unseen shape.
+
+Let the order be $(d_i,y_i)$ starting at $(0,0)$, with strictly increasing
+travel, nondecreasing load and peak $P=y_n$. We fix the first-loading
+criterion in advance for future fabrication.
+\begin{equation}
+ \err(F,y)=\frac{\max_i|F_i-y_i|}{P}\leq \tau=0.10,
+ \qquad \max_i F_i < 5\N .
+\end{equation}
+The common denominator avoids division by small forces near contact. For
+a line through zero, the admissible slope belongs to
+\begin{equation}
+ I_y=\bigcap_{d_i>0}
+ \left[\frac{y_i-\tau P}{d_i},\frac{y_i+\tau P}{d_i}\right].
+\end{equation}
+An empty intersection rules out the entire linear family. A nonempty one
+still requires a manufacturable design. These tests address the requested
+knots only. No continuous-path or safety guarantee follows.
+
+\newpage
+\section{Geometry, forward model and inverse decision}
+A finger $g=(L,b,t)$ has span to contact $L$, width $b$ and thickness $t$,
+all in mm. The roller acts 2 mm inside the free end. The fixed tab is
+$16\times16\times3.2\mm$. The static box is $(L+18,16,3.2)$ and volume is
+$819.2+(L+2)bt$ in $\mathrm{mm}^3$. Swept clearance and access for the
+fixture are separate shop checks. Candidate spans are 35, 37, 41, 43,
+47, 49, 51, 53, 55 and 57. Allowed widths are a subset of 6, 8, 10 and 12.
+Eight through sixteen layers of 0.2 mm give the thickness grid.
+
+Orders have at least two positive displacements, $d_n\le3\mm$ and
+$0.2\le P\le5$ N. We enforce the specified box, minimum thickness and maximum
+volume. We also impose $d_n/L\le0.08$ and screen root strain using
+$1.5(t+0.12)d_n/L^2\le\min(0.006,\epsilon_{\rm user})$. The screen ignores
+the tab stress concentration. It cannot certify elastic operation.
+
+\begin{center}
+\setlength{\unitlength}{1pt}
+\small
+\begin{picture}(354,74)
+\put(12,26){\framebox(65,26){tab}}
+\put(77,26){\framebox(218,13){}}
+\put(77,18){\line(0,1){40}}
+\put(278,40){\makebox(16,26){\Large$\downarrow$}}
+\put(294,57){\makebox(40,10)[l]{$F$}}
+\put(77,13){\line(1,0){209}}
+
+\put(168,0){\makebox(28,10){$L$}}
+\put(12,55){\makebox(65,12){16 mm}}
+\put(286,22){\line(0,-1){12}}
+\put(296,26){\line(1,0){14}}
+\put(296,39){\line(1,0){14}}
+\put(314,26){\makebox(12,13){$t$}}
+\end{picture}\\[-2pt]
+\footnotesize Side view. The tab edge fixes the span origin. The load acts 2 mm from the tip.
+\end{center}
+
+\subsection{Calibration models}
+The nominal bending stiffness is $k_0=E_0bt^3/(4L^3)$ with
+$E_0=2200$ MPa. For a process $w$ define $s=L+c$, $q=t+h$, and
+$E_g=E a_6^{[b=6]} a_{12}^{[b=12]} a_o^{[5t\ {\rm odd}]}$.
+Using bending and shear compliance in series~\cite{beam}, with $I=bq^3/12$,
+$G=E_g/2.7$ and shear area $5bq/6$, gives
+\begin{equation}
+ k_w(g)=\left[\frac{4s^3}{E_g bq^3}+
+                    \frac{3.24s}{E_g bq}\right]^{-1}.
+\end{equation}
+The finite planning library takes $E\in\{1850,2200,2550\}$ MPa,
+$h\in\{-0.12,0,0.12\}$ mm, $c\in\{0,2\}$ mm and each penalty in
+$\{0.76,1\}$. These are stress-test assumptions. The high-modulus, thick,
+unpenalized, zero-extension corner must give less than 5 N at full travel.
+
+\subsection{Decision rule}
+For a predicted calibration force $f$ let $u(f)=0.01\N+0.03f$.
+Retain every $w$ whose six predictions satisfy $|z_j-f_j|\le u(f_j)$
+for readings $z$. Denote this set by $\modelset(z)$. A separate consistency
+check requires $|2z_{\rm low}-z_{\rm high}|\le0.03\N+0.08z_{\rm high}$
+on each finger. With fractional drift $\rho=0.05$, the conditional slope range is
+\begin{equation}
+ [k_-,k_+]=[(1-\rho)\min_{w\in\modelset(z)} k_w,\,
+                  (1+\rho)\max_{w\in\modelset(z)} k_w].
+\end{equation}
+The bounded rule minimizes the larger endpoint error over the legal grid,
+breaking ties by volume then dimensions. Both endpoints must meet (1).
+The midpoint is the forecast. Empty support or failure to meet the bound
+causes refusal. This range has no statistical confidence level.
+
+\newpage
+\section{Designing the calibration object}
+For a proposed set of fingers $C$, let $B_w(C)$ be the Cartesian product of
+the six or fewer force intervals. Two models are indistinguishable for
+some admissible readings when $B_v(C)\cap B_w(C)\ne\varnothing$.
+The larger stroke gives the tighter separation test for this noise model.
+The smaller stroke checks linearity on the same shape. For target $g$, let $H=(1+\rho)\max(k_v,k_w)$ and
+$A=(1-\rho)\min(k_v,k_w)$. A single requested peak cannot accept both
+extremes if
+\begin{equation}
+ (1-\tau)H>(1+\tau)A .
+\end{equation}
+Indeed, at unit travel the requested peak must lie between
+$H/(1+\tau)$ and $A/(1-\tau)$. We count one conflict for each overlapping
+pair and query geometry satisfying (5). This counts disagreements, without
+assuming a population frequency or requiring that each query be feasible
+for a particular order.
+
+\paragraph{Budget.}
+We screen 162 possible fingers with $L\in\{30,32,39,45,52,59\}$,
+$b\in\{6,10,12\}$ and the nine layer counts. The high stroke is the
+largest hundredth of a millimeter at or below the minimum of 2 mm,
+$0.005 L^2/[1.5(t+0.12)]$ and the stroke for 4 N at the stiff corner.
+The low stroke is half that value. We enumerate sets of one to three
+distinct fingers, charging the full tab (40 mm wide for multiple fingers)
+and every extension against $4600\vol$. Query spans are even integers
+34--60 mm, with all four widths and nine thicknesses, giving 504 queries.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Coupon & Eligible designs & Overlaps & Conflicts & Affected & Volume\\
+\midrule
+Earlier three & --- & 332 & 26,726 & 168 & 4516.0\\
+Best single & 162 & 1,512 & 307,872 & 500 & 1523.2\\
+Best pair & 10,621 & 296 & 39,716 & 468 & 3200.0\\
+Best triple & 199,792 & 105 & 2,268 & 252 & 4019.2\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent
+The objective orders designs by conflicts, affected geometries, overlapping
+pairs, volume and finally geometry. The earlier coupon was optimized on a
+smaller grid without a 12 mm penalty. The new winner leaves fewer conflicts
+but spreads them across half the query grid. It is optimal only for the
+stated objective, strokes, models and candidates. The 8 mm path is absent
+from every calibration candidate.
+\begin{center}
+\small
+\begin{tabular}{crrrrl}
+\toprule
+Finger & $L$ & $b$ & $t$ & Layers & Strokes (mm)\\
+\midrule
+1 & 30 & 6 & 3.2 & 16 & 0.385,\ 0.770\\
+2 & 30 & 10 & 2.2 & 11 & 0.645,\ 1.290\\
+3 & 32 & 12 & 1.6 & 8 & 0.990,\ 1.980\\
+\bottomrule
+\end{tabular}
+\end{center}
+The connected part measures $50\times40\times3.2\mm$. Doubling drift to
+10\% leaves 52,920 conflicts. Halving the entire force-error allowance
+at 5\% drift leaves 24 overlapping pairs and zero conflicts under (5).
+
+\newpage
+\section{Where a different choice of geometry cannot help}
+\paragraph{An exact blind spot.}
+Consider the nominal process and a second process with identical parameters
+except for a factor of 0.76 on width 8 mm alone. All six readings coincide.
+The second process lies outside the planning library. For a linear
+1.4 N order at 2 mm restricted to width 8, the bounded solution
+$(37,8,2.0)$ predicts 1.387 N. The second process gives 1.054 N, a
+24.73\% request error. For two possible positive values $a<b$, the
+best common point forecast under relative loss equalizes its errors.
+\begin{equation}
+ \min_x\max\{|x-a|/a, |x-b|/b\}
+ =\frac{b-a}{b+a}, \qquad x^*=\frac{2ab}{a+b}.
+\end{equation}
+Here the minimum is 13.64\%. Every allowed target has the same response
+ratio. No choice of length or thickness can restore a uniform 10\%
+guarantee for this width. Repeated measurements on the same fingers
+cannot reveal that penalty.
+
+\paragraph{A refusal inside the library.}
+Consider $E=1850$ MPa with $c=0$ and $E=2200$ MPa with $c=2$ mm.
+Both have $h=-0.12$ mm, $a_6=a_o=0.76$ and $a_{12}=1$. The midpoints
+of their overlapping boxes give approximately
+$(0.863,1.725,0.745,1.490,0.540,1.081)$ N. For a 6 mm wide linear
+target reaching 0.21 N at 2 mm, each model admits a design with drift.
+Their individual optima are $(51,6,2.0)$ and $(53,6,2.2)$, with worst
+errors 5.53\% and 6.83\%. The joint optimum over all 82 legal designs
+is $(41,6,1.6)$ at 10.34\%. The refusal depends on the discrete grid.
+
+\paragraph{Request-level census.}
+For each of the 105 overlap midpoints we keep \emph{all} compatible
+processes. We vary the required width and peak from 0.20 to 4.00 N
+in 0.05 N increments at 2 mm. The box is $75\times16\times3.2\mm$,
+volume at most $2050\vol$, thickness at least 1.6 mm and strain limit
+0.006. Let $S_w$ be the legal designs satisfying (1) throughout drift.
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Outcome & 6 mm & 8 mm & 10 mm & 12 mm & Total\\
+\midrule
+Shared design exists & 3853 & 5014 & 4550 & 3305 & 16,722\\
+All $S_w$ nonempty, no shared design & 362 & 467 & 446 & 385 & 1,660\\
+Some $S_w$ empty & 3870 & 2604 & 3089 & 4395 & 13,958\\
+\bottomrule
+\end{tabular}
+\end{center}
+Only the middle row isolates insufficient information. It occurs for at
+least one history in 193 of 308 requests. The last row includes requests
+that could succeed in some processes. It cannot be rescued in every
+process even with perfect identification. The histories deliberately
+sample ambiguous readings, so these counts do not estimate shop prevalence.
+
+\newpage
+\section{Evidence from published measurements}
+For one calibration specimen with travel $x_j$ under known forces $f_j$,
+we estimate a slope through the origin and scale the nominal prediction.
+\begin{equation}
+ \widehat k_c=\frac{\sum_j x_j f_j}{\sum_j x_j^2},\qquad
+ \alpha_c=\frac{\widehat k_c}{k_0(g_c)},\qquad
+ \widehat k_t=\alpha_c k_0(g_t).
+\end{equation}
+The target contributes no stiffness observation to the fit. For the
+three-finger compiler the scalar is the arithmetic mean of the three
+ratios, each fitted from two readings. The following replays probe parts
+of this rule under different experimental conditions.
+
+\paragraph{Held-out specimens of one shape.}
+Shalbayeva~\cite{pla} reports deflections of five virgin PLA cantilevers
+at five dead loads from 2.955 to 4.917 N. The nominal span and section
+are $100\times30\times4\mm$, with a hole for the load and 15\% gyroid
+infill. We use each specimen once as calibration and evaluate the fitted
+line at the other specimens' observed displacements. On the first ordered
+pair the fitted slope is $0.5704\N/\mathrm{mm}$ and the maximum error is
+4.40\% of peak. Sixteen of twenty ordered pairs pass the force-error
+criterion. The reported tracking resolution motivates a sensitivity
+analysis in which every displacement may vary independently by 0.2 mm.
+Nine pairs pass for the whole box. The box is hypothetical. These twenty
+comparisons share five specimens. Travel exceeds our design domain, and
+the test cannot isolate a change in geometry.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Calibration specimen & 1 & 2 & 3 & 4 & 5\\
+\midrule
+Slope (N/mm) & 0.5704 & 0.5466 & 0.5927 & 0.6149 & 0.6244\\
+Multiplier & 0.5401 & 0.5176 & 0.5612 & 0.5823 & 0.5913\\
+Passes among four other specimens & 4 & 2 & 4 & 3 & 3\\
+Passes throughout displacement box & 2 & 1 & 3 & 2 & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+\paragraph{Held-out designs in another material.}
+Almeida et al.~\cite{nylon} report regression slopes for six nylon
+cantilever designs. With their nominal dimensions and Table 2 slopes we
+test (7) on every ordered pair, scoring
+$|\widehat k_t/k_t-1|$. From design 1 the prediction for design 2 is
+30.66 N/m versus 20.6 N/m reported. None of 30 ordered pairs is within
+10\%, including the six pairs within the shorter span. Median relative
+error is 81.73\%. This is a diagnostic on published summaries.
+
+There is an important source inconsistency. Inverting the article's
+equation (1) with the reported 39.0 N/m and design 4's measured
+$40.0\times5.14\times1.00\mm$ gives 1942 MPa, whereas Table 2 gives
+796 MPa. Designs 5 and 6 also disagree. Individual traces and matched
+lot identifiers are unavailable in these tables. We preserve the values
+as published and exclude this diagnostic from model selection.
+
+\paragraph{Scope of evidence.}
+Neither source contains a matched calibration and unseen target on an
+unfamiliar extrusion printer under the proposed PLA process. A correct
+fit on one specimen does not establish the multiplier across shapes.
+The smallest discriminating PLA experiment therefore remains prospective.
+
+\newpage
+\section{Paired computational comparison}
+We generated 12 virtual printer profiles with two lot shifts each and four
+orders per lot. Six profiles perturb library moduli by up to 12 MPa. Six
+sample continuous parameter values, with an additional 8 mm path factor
+and a span trend. Each order has five knots. The four peak force-to-travel ratios are
+0.29, 0.82, 1.55 and 0.52 N/mm at 2.25, 1.80, 1.25 and 2.10 mm.
+Two orders have small quadratic curvature. Profile tuples and lot shifts
+are distinct from development cases. Legal target spans are absent from
+the calibration candidates and the even-span design queries.
+
+Each episode supplies one object's six forces to all methods. We compare
+the earlier and selected coupons in separate matched episodes using common
+perturbations. With lot shift $\ell$ and reading perturbation $\eta_j$,
+simulated calibration forces are $f_j(1+\ell)(1+\eta_j)$ rounded to six
+decimals, with $|\ell|\le0.007$ and $|\eta_j|\le0.006$. Target forces use
+a separate implementation of bending and shear compliance.
+\begin{equation}
+ F(d)=d\,k_w(g)(1+\ell)(1+\delta)
+       m_8^{[b=8]}(L/32)^\gamma[1+0.9(d/L)^2].
+\end{equation}
+Here $|\delta|\le0.045$. The shifted profiles additionally use
+$m_8\in[0.79,1.04]$ and $\gamma\in[-0.19,0.16]$. Other profiles set
+$m_8=1$ and $\gamma=0$. The span trend is a target discrepancy.
+No material failure or cycling law is simulated. These processes share a
+mechanical backbone with the competitors, which limits generalization.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Order & Travel (mm) & Peak (N) & Box length (mm) & Widths (mm)\\
+\midrule
+Fine & 2.25 & 0.6525 & 75 & 6, 8\\
+Medium & 1.80 & 1.4760 & 71 & 8, 10, 12\\
+Firm & 1.25 & 1.9375 & 65 & 10, 12\\
+Wide & 2.10 & 1.0920 & 75 & 12\\
+\bottomrule
+\end{tabular}
+\end{center}
+\paragraph{Methods.}
+Identical CAD minimizes nominal error while ignoring calibration for
+geometry. The scalar uses (7). Fitted mechanics searches offsets, clamp
+extensions and penalty levels, profiles the common modulus in log space
+and adds a small quadratic regularizer. The bounded rule tests both
+endpoints of (4). A preserved direct policy uses a mixture over process
+effects with correlated log-stiffness residuals. Each returns one design
+and one predicted slope or refuses. All have the same geometry constraints
+and first-target budget. The bounded policy has the additional objective
+of meeting the request throughout its interval.
+
+The original predictions comprise $96\times2\times5=960$ assignments.
+An additional fresh-context agent independently wrote one policy using
+only the common brief and print settings. It mixes 405 combinations of
+offset, extension and path effects with a heavy-tailed likelihood and
+ranks by estimated success probability. Its reported slope is constrained
+to the admissible interval. We locked its 192 predictions separately
+before scoring. This supplementary replay reuses the existing test population. The integrator knew the simulator. Code and
+forecast hashes permit replay, without establishing external time priority.
+
+\newpage
+\section{Results and sensitivity to refusal rules}
+Every assignment counts in the success denominator. In the point-design
+contest a method may guess when the library is empty. The export rule
+requires every method to have a supported interval and an upper prediction
+below 5 N. These are two scorings of the same proposals.
+\begin{center}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{Point passes} & \multicolumn{4}{c}{Selected coupon, export rule}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-7}
+Method & Earlier & Selected & Pass & Refuse & Error (\%) & Waste\\
+\midrule
+Identical CAD & 7 & 7 & 1 & 48 & 24.70 & 4874\\
+Scalar & 60 & 78 & 44 & 48 & 6.00 & 4097\\
+Fitted mechanics & 71 & 84 & 42 & 48 & 6.08 & 4134\\
+Bounded & 45 & 46 & 46 & 50 & 2.90 & 4019\\
+Direct policy & 81 & 88 & 48 & 48 & 3.99 & 4019\\
+Fresh agent & 80 & 89 & 48 & 48 & 3.93 & 4019\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent
+Each count is out of 96. Error averages (1) over attempted designs only.
+Waste is mean nominal $\mathrm{mm}^3$ per assignment, charging every coupon
+and every unsuccessful target. It excludes unobserved purge, failures
+during fabrication and labor. The skilled-operator arm is pending.
+
+\paragraph{Eligibility changes the comparison.}
+For the selected coupon all 48 shifted assignments lack support. The
+scalar succeeds on 34 of those if guesses are permitted. Its apparent
+advantage over the bounded policy reverses under common export rules.
+Among 46 bounded attempts, 45 simulated traces lie inside the forecast
+interval at every knot, despite all 46 meeting tolerance. Interval coverage
+and response accuracy answer different questions. The earlier coupon
+permits 64 attempts for the scalar with 41 passes. Changing coupons can
+reduce support by exposing disagreement with the library.
+
+\paragraph{Dependence.}
+We resample the 12 complete machine clusters 10,000 times, maintaining
+pairs across methods, lots and requests. For point scoring, the selected
+coupon improves scalar success by 18.75 percentage points over the earlier
+one (central 95\% bootstrap range 6.25 to 33.33). On the selected coupon
+fitted mechanics gains 6.25 points over scalar ($-6.25$ to 16.67), while
+the original direct policy gains 10.42 points (2.08 to 18.75). These
+describe sensitivity to the chosen virtual profiles. They provide no
+confidence statement about a population of physical printers.
+
+\paragraph{Example output.}
+For nominal synthetic readings and a 1.4 N order at 2 mm the bounded rule
+selects $(47,6,2.8)$ and a $65\times16\times3.2\mm$ part. Its 1.391 N
+prediction has a 1.322--1.461 N interval. The largest endpoint error is
+5.58\%. These values come from the sealed simulation.
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Travel (mm) & 0 & 0.5 & 1.0 & 1.5 & 2.0\\
+\midrule
+Requested force (N) & 0 & 0.350 & 0.700 & 1.050 & 1.400\\
+Lower prediction (N) & 0 & 0.330 & 0.661 & 0.991 & 1.322\\
+Point prediction (N) & 0 & 0.348 & 0.696 & 1.044 & 1.391\\
+Upper prediction (N) & 0 & 0.365 & 0.731 & 1.096 & 1.461\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\section{Prospective test and decision threshold}
+For the minimal test, register the scalar, order, settings, machine,
+unopened lot, staff and thresholds before calibration. Print the connected
+coupon flat with 0.2 mm layers, 0.4 mm nozzle and full fill. Condition
+each part for 24 hours. Seat the tab between two reusable machined jaws.
+Use a calibrated force transducer, displacement reference and roller at
+0.5 mm/s, dwelling one second at each knot. Record the six loaded values
+once. For measured force $z$ require an absolute uncertainty bound $u$
+with $1.03u\le0.01\N+0.03z$ so even the lowest plausible true force
+admits that error. Preserve the independent time witness's registration,
+forecast, mesh and toolpath digests before releasing the respective jobs.
+
+Fabricate one different target if authorized. Record 100 complete cycles.
+With trapezoidal loading and return works $W_\uparrow,W_\downarrow$ on
+cycle one, the additional raw qualification gates are
+\begin{equation}
+ \left|1-W_\downarrow/W_\uparrow\right|\le0.15,\qquad
+ \left|F_{100}(d_n)/F_1(d_n)-1\right|\le0.10 .
+\end{equation}
+The second is a wear proxy that also reflects creep and conditioning.
+For a positive claim propagate instrument bounds through the force and
+ratio tests. A marginal pass becomes indeterminate. Retain failures,
+refusals and missing assignments. Include calibration, setup, design,
+measurement, cleanup, purge and rejected material in costs.
+
+\paragraph{Independent comparison.}
+Two sites, four new printers, two new lots per printer and three orders
+give 24 blocks. Within each block share one coupon, lock six methods
+including an experienced operator and a new direct agent, then randomize
+blinded targets. Charge the full calibration to each method and count it
+once in program totals. Reserve an additional shop, machine, lot and
+independently chosen response. No such physical trial has been conducted.
+
+Keep the scalar reference until repeatable residual structure exceeds
+instrument bounds on at least two printers. Require at least a ten-point
+success gain overall and on three of four machines, 20\% lower complete-pair
+error, no higher refusal or qualification-failure rate, and at most 10\%
+extra labor and waste. Require replication on a fresh cohort. Physical
+claims must be limited to measured combinations.
+
+{\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}
+\bibitem{he} L. He, H. Peng, M. Lin, R. Konjeti, F. Guimbreti\`ere and J. E. Froehlich.
+\href{https://doi.org/10.1145/3332165.3347951}{Ondul\'e: Designing and Controlling 3D Printable Springs}. UIST, 2019.
+\bibitem{dreams} Virginia Tech DREAMS Lab.
+\href{https://dreams.me.vt.edu/research/material-extrusion.html}{Material Extrusion}. Research overview.
+\bibitem{beam} Delft University of Technology.
+\href{https://interactivetextbooks.citg.tudelft.nl/computational-modelling/structural_linear/timoshenko_md.html}{Timoshenko Beam}. Computational Modelling, online textbook.
+\bibitem{pla} B. Shalbayeva.
+\href{https://www.oxfordjss.org/_files/ugd/a9c49e_bd78e351a9e24d5e841b545603971ded.pdf}{Bending Stiffness of Recycled Polylactic Acid in FDM Printing: a Cantilever Beam Deflection Study}.
+Oxford Journal of Student Scholarship 11(7), 353--373, 2026. Appendix A.
+\bibitem{nylon} A. Almeida, G. Andrews, D. Jaiswal and K. Hoshino.
+\href{https://doi.org/10.3390/mi10070470}{The Actuation Mechanism of 3D Printed Flexure-Based Robotic Microtweezers}.
+Micromachines 10(7), 470, 2019. Tables 1--2.
+\end{thebibliography}}
+\end{document}
