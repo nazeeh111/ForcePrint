@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510" role="img" aria-labelledby="title desc">
+<title id="title">One simulated calibration and a different target flexure</title>
+<desc id="desc">Orange marks show probe centers and requested forces. The model band includes drift. The numerical data are in transfer/demo-lock.json.</desc>
+<metadata>Forecast SHA-256 f15e542949d55450f305b4e84c77cabe3022b4561f6e957992294bda663dafef</metadata>
+<rect width="1200" height="510" fill="#f7faf9"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="42" y="48" font-size="29" fill="#102f40" font-weight="700" text-anchor="start">Calibration object</text>
+<text x="42" y="83" font-size="21" fill="#395869" font-weight="400" text-anchor="start">Span × width × thickness (mm)</text>
+<rect x="42" y="108" width="80" height="200" fill="#102f40"/>
+<rect x="122" y="263.0" width="160" height="30" fill="#006b66"/>
+<circle cx="272" cy="278.0" r="6" fill="#af3f13" stroke="white" stroke-width="3"/>
+<text x="318" y="285.0" font-size="23" fill="#102f40" font-weight="600" text-anchor="start">30 × 6 × 3.2</text>
+<rect x="122" y="183.0" width="160" height="50" fill="#006b66"/>
+<circle cx="272" cy="208.0" r="6" fill="#af3f13" stroke="white" stroke-width="3"/>
+<text x="318" y="215.0" font-size="23" fill="#102f40" font-weight="600" text-anchor="start">30 × 10 × 2.2</text>
+<rect x="122" y="108.0" width="170" height="60" fill="#006b66"/>
+<circle cx="282" cy="138.0" r="6" fill="#af3f13" stroke="white" stroke-width="3"/>
+<text x="318" y="145.0" font-size="23" fill="#102f40" font-weight="600" text-anchor="start">32 × 12 × 1.6</text>
+<text x="42" y="359" font-size="29" fill="#102f40" font-weight="700" text-anchor="start">Target flexure</text>
+<rect x="42" y="383" width="80" height="80" fill="#102f40"/>
+<rect x="122" y="408.0" width="245" height="30" fill="#006b66"/>
+<circle cx="357" cy="423.0" r="6" fill="#af3f13" stroke="white" stroke-width="3"/>
+<text x="388" y="430.0" font-size="23" fill="#102f40" font-weight="600" text-anchor="start">47 × 6 × 2.8</text>
+<circle cx="49" cy="490" r="6" fill="#af3f13" stroke="white" stroke-width="3"/>
+<text x="68" y="497" font-size="20" fill="#395869" font-weight="400" text-anchor="start">Probe center, 2 mm from each tip</text>
+<line x1="568" y1="28" x2="568" y2="481" stroke="#bdd1ce" stroke-width="2"/>
+<text x="613" y="48" font-size="29" fill="#102f40" font-weight="700" text-anchor="start">Force response</text>
+<text x="1156" y="47" font-size="19" fill="#006b66" font-weight="700" text-anchor="end">SIMULATION</text>
+<circle cx="621" cy="82" r="6" fill="white" stroke="#af3f13" stroke-width="3"/>
+<text x="637" y="89" font-size="20" fill="#102f40" font-weight="400" text-anchor="start">Request</text>
+<line x1="746" y1="82" x2="776" y2="82" stroke="#006b66" stroke-width="4"/>
+<text x="786" y="89" font-size="20" fill="#102f40" font-weight="400" text-anchor="start">Prediction</text>
+<rect x="909" y="73" width="26" height="17" fill="#99d8ce" stroke="#367e76"/>
+<text x="945" y="89" font-size="20" fill="#102f40" font-weight="400" text-anchor="start">Conditional range</text>
+<line x1="674" y1="385.0" x2="1132" y2="385.0" stroke="#c6d6d6" stroke-width="1"/>
+<text x="656" y="392.0" font-size="18" fill="#395869" font-weight="400" text-anchor="end">0.0</text>
+<line x1="674" y1="321.0" x2="1132" y2="321.0" stroke="#c6d6d6" stroke-width="1"/>
+<text x="656" y="328.0" font-size="18" fill="#395869" font-weight="400" text-anchor="end">0.4</text>
+<line x1="674" y1="257.0" x2="1132" y2="257.0" stroke="#c6d6d6" stroke-width="1"/>
+<text x="656" y="264.0" font-size="18" fill="#395869" font-weight="400" text-anchor="end">0.8</text>
+<line x1="674" y1="192.99999999999997" x2="1132" y2="192.99999999999997" stroke="#c6d6d6" stroke-width="1"/>
+<text x="656" y="199.99999999999997" font-size="18" fill="#395869" font-weight="400" text-anchor="end">1.2</text>
+<line x1="674" y1="129.0" x2="1132" y2="129.0" stroke="#c6d6d6" stroke-width="1"/>
+<text x="656" y="136.0" font-size="18" fill="#395869" font-weight="400" text-anchor="end">1.6</text>
+<line x1="674" y1="385" x2="674" y2="129.0" stroke="#dbe6e5" stroke-width="1"/>
+<text x="674" y="415" font-size="19" fill="#395869" font-weight="400" text-anchor="middle">0</text>
+<line x1="788.5" y1="385" x2="788.5" y2="129.0" stroke="#dbe6e5" stroke-width="1"/>
+<text x="788.5" y="415" font-size="19" fill="#395869" font-weight="400" text-anchor="middle">0.5</text>
+<line x1="903" y1="385" x2="903" y2="129.0" stroke="#dbe6e5" stroke-width="1"/>
+<text x="903" y="415" font-size="19" fill="#395869" font-weight="400" text-anchor="middle">1</text>
+<line x1="1017.5" y1="385" x2="1017.5" y2="129.0" stroke="#dbe6e5" stroke-width="1"/>
+<text x="1017.5" y="415" font-size="19" fill="#395869" font-weight="400" text-anchor="middle">1.5</text>
+<line x1="1132" y1="385" x2="1132" y2="129.0" stroke="#dbe6e5" stroke-width="1"/>
+<text x="1132" y="415" font-size="19" fill="#395869" font-weight="400" text-anchor="middle">2</text>
+<text x="619" y="136" font-size="19" fill="#102f40" font-weight="700" text-anchor="end">N</text>
+<text x="1151" y="415" font-size="19" fill="#102f40" font-weight="700" text-anchor="start">mm</text>
+<polygon points="674.000,385.000 788.500,332.124 903.000,279.247 1017.500,226.371 1132.000,173.495 1132.000,151.231 1017.500,209.673 903.000,268.115 788.500,326.558 674.000,385.000" fill="#99d8ce" stroke="#367e76" stroke-width="1.5"/>
+<polyline points="674.000,385.000 788.500,329.341 903.000,273.681 1017.500,218.022 1132.000,162.363" fill="none" stroke="#006b66" stroke-width="4"/>
+<circle cx="674" cy="385" r="6" fill="white" stroke="#af3f13" stroke-width="3"/>
+<circle cx="788.5" cy="329.0" r="6" fill="white" stroke="#af3f13" stroke-width="3"/>
+<circle cx="903" cy="273.0" r="6" fill="white" stroke="#af3f13" stroke-width="3"/>
+<circle cx="1017.5" cy="217.0" r="6" fill="white" stroke="#af3f13" stroke-width="3"/>
+<circle cx="1132" cy="161.0" r="6" fill="white" stroke="#af3f13" stroke-width="3"/>
+<text x="614" y="459" font-size="26" fill="#102f40" font-weight="700" text-anchor="start">1.391 N at 2 mm</text>
+<text x="614" y="493" font-size="21" fill="#395869" font-weight="400" text-anchor="start">Range 1.322–1.461 N with ±5% drift</text>
+</g></svg>

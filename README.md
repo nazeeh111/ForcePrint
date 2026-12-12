@@ -1,27 +1,38 @@
 # ForcePrint
 
-Compile a sampled force–travel curve into an editable PLA cantilever. On a new printer, use **one connected calibration object, six readings and at most one target print**. The design includes a force interval at every requested displacement. A refusal ends the episode.
+Turn a force–displacement curve, a size envelope and material limits into an editable PLA flexure. On an unfamiliar printer, the budget is **one calibration object, six force readings and at most one target print**.
 
-[Paper](output/pdf/paper.pdf) · [LaTeX source](paper/main.tex) · [Calibration STEP](transfer/cad/coupon.step) · [Target STEP](transfer/cad/target.step) · [Fixture drawing](output/pdf/Fixture.pdf) · [Blind test kit](transfer/PROTOCOL.md) · [Print settings](protocol/settings.json)
+[Paper](output/pdf/paper.pdf) · [LaTeX](paper/main.tex) · [Calibration STEP](transfer/cad/coupon.step) · [Target STEP](transfer/cad/target.step) · [Fixture](output/pdf/Fixture.pdf) · [Blind test kit](transfer/PROTOCOL.md) · [Print settings](protocol/settings.json)
 
-**Research prototype. No physical transfer has been demonstrated.** All shop results, the skilled operator, the independent second-shop order, hysteresis, wear, measured labor and material costs remain pending. Published measurements and virtual trials are reported separately below.
+**Simulation and research prototype.** Independent PLA transfer, operator trials and a second shop’s response are pending. The parts are for low-force, noncritical bench work only.
 
-![Orthographic and isometric views of the single three-finger calibration object](transfer/cad/coupon.png)
+![Simulated example. The three-finger coupon leads to a 47 × 6 × 2.8 mm target. At 2 mm the request is 1.400 N and the prediction is 1.391 N with a conditional range of 1.322–1.461 N.](transfer/example.svg)
 
-## Rebuild the example
+## Try the example without a printer
 
-From a clean checkout, run these commands at the repository root. The numerical study uses Python 3.13 and the standard library. CAD uses build123d 0.13.0. Use a new output directory for each CAD run.
+Use Python 3.13 and the standard library. The demo recomputes the bounded design from the [request](examples/request.json) and [six synthetic forces](transfer/synthetic.json), then checks it against the [locked prediction](transfer/demo-lock.json). It prints every requested force, prediction and interval. It never sends a job to a printer.
 
 ~~~sh
-python3.13 -m unittest -v
-python3.13 -m venv .venv
+git clone https://github.com/nazeeh111/ForcePrint.git
+cd ForcePrint
+python3.13 demo.py
+~~~
+
+The example fits a 70 × 16 × 3.2 mm box. At 2 mm travel it predicts **1.391 N** for a **1.400 N** request. The 1.322–1.461 N range covers compatible models under an assumed ±5% drift. It has no confidence level. A real part can fall outside it.
+
+[Inspect the registration](transfer/demo-plan.json) · [Coupon views](transfer/cad/coupon.png) · [Target views](transfer/cad/target.png) · [Numerical trials](transfer/supplement/summary.csv)
+
+## Rebuild the geometry
+
+The STEP and STL files are ready to inspect. To regenerate them, use the repository root and a fresh destination. The numerical replay uses Python 3.13. The CAD rebuild was checked with Python 3.12 and build123d 0.13.0.
+
+~~~sh
+python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python build_cad.py .work/demo
 ~~~
 
-The rebuild regenerates the [registration](transfer/demo-plan.json), [prediction lock](transfer/demo-lock.json), calibration object, target and jaw. It checks the lock bytes, STEP geometry, bore clearance, STL volume, mesh closure and STL hashes. The demo reuses recorded simulation timestamps only for reproducibility. STEP export timestamps may vary. The release was checked with Python 3.13 for the numerical work and Python 3.12 with the pinned CAD package for export.
-
-The [example order](examples/request.json) asks for 1.4 N at 2 mm in a 70 × 16 × 3.2 mm box. With [synthetic readings](transfer/synthetic.json), the bounded method selects a 47 mm span, 6 mm width and 2.8 mm thickness. It predicts **1.391 N**, with a conditional range of **1.322–1.461 N**. This includes assumed ±5% inter-print drift. The range has no confidence level and can miss real behavior.
+The rebuild verifies the registration and prediction bytes, STEP geometry, bore clearance, STL volume, mesh closure and STL hashes. It reuses simulation timestamps for reproducibility. STEP export timestamps may vary.
 
 | Released part | Nominal size in mm | Volume in mm³ | Fabrication |
 |---|---|---:|---|
@@ -46,7 +57,7 @@ LOCK=$(python3.13 -c 'from forceprint import read; print(read(".work/example/loc
 .venv/bin/python field.py export .work/example/lock.json "$LOCK" .work/example/target
 ~~~
 
-Use [field.py](field.py) for enrollment and export. The earlier standalone functions in forceprint.py and study.py remain frozen dependencies of the original computational panel. They use an older coupon and are unsuitable for field jobs. The [CAD source](cad_model.py) and STEP solids are editable. Editing a sealed geometry invalidates the forecast.
+Use [field.py](field.py) for enrollment and export. The earlier standalone commands in `forceprint.py` and `study.py` remain frozen dependencies of the original computational panel. They use an older coupon and are unsuitable for field jobs. The [CAD source](cad_model.py) and STEP solids are editable. Editing a sealed geometry invalidates the forecast.
 
 ## Smallest physical test
 
@@ -86,9 +97,10 @@ The [original forecast lock](transfer/panel/forecasts.json), [960 outcomes](tran
 ## Reproduce the research
 
 ~~~sh
+python3.13 -m unittest -v
 python3.13 verify.py
 .venv/bin/python fixture_sheet.py
 sh paper/build.sh
 ~~~
 
-The full numerical replay takes several minutes and writes an isolated directory under .work. It regenerates the searches, measured replays, uncertainty checks, request map, all forecasts and scored rows. It checks the original receipt, replays predictions allowing the new simulation clock, then uses the original receipt to verify the supplemental lock. The paper builds with Tectonic and a standard TeX bundle. The self-contained main.tex also has an inline bibliography. No authorship or affiliation is asserted. The drawing uses ReportLab. No command controls a printer.
+Run `python3.13 demo.py --svg` to emit the illustration above from the same checked data. The full numerical replay takes several minutes and writes an isolated directory under .work. It regenerates the searches, measured replays, uncertainty checks, request map, all forecasts and scored rows. It checks the original receipt, replays predictions allowing the new simulation clock, then uses the original receipt to verify the supplemental lock. The paper builds with Tectonic and a standard TeX bundle. The self-contained main.tex also has an inline bibliography. No authorship or affiliation is asserted. The drawing uses ReportLab. No command controls a printer.
