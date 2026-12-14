@@ -78,7 +78,7 @@ The [comparison plan](protocol/comparison.md) reserves four printers, eight lots
 
 The [published PLA replay](results/replay.csv) fits one multiplier per specimen. Sixteen of 20 ordered same-geometry pairs meet the response tolerance, falling to nine under a [±0.2 mm sensitivity check](transfer/displacement.csv). The five specimens are reused. In a [cross-geometry nylon diagnostic](data/nylon.md), none of 30 slope predictions passes. The source has inconsistent dimensions and modulus summaries. Neither result is a paired PLA transfer test. See [provenance](data/README.md).
 
-For the selected coupon, each row below uses the same **96 simulated assignments** on 12 virtual printers, two lots each and four requests. Point scoring permits unsupported guesses. Export scoring requires model support and a load ceiling for everyone. Refusals count as misses. Mean error is conditional on an attempted target. Waste charges full coupon volume and every missed target. Real time, failures during fabrication, hysteresis and wear are unobserved.
+For the selected coupon, each row below uses the same **96 simulated assignments** on 12 virtual printers, two lots each and four requests. Point scoring permits unsupported guesses. Export scoring requires model support and a load ceiling for everyone. Refusals count against assigned success. The report calls an attempted target that failed a **miss**. Passes, misses and refusals together account for all 96 assignments. Mean error includes attempts only. Waste charges full coupon volume and every missed target. Real time, failures during fabrication, hysteresis and wear are unobserved.
 
 | Method | Point passes | Export passes | Export refusals | Mean export error | Waste mm³ per export assignment |
 |---|---:|---:|---:|---:|---:|
@@ -93,6 +93,25 @@ For the selected coupon, each row below uses the same **96 simulated assignments
 The [original forecast lock](transfer/panel/forecasts.json), [960 outcomes](transfer/panel/all.csv), [stratified results](transfer/panel/summary.csv) and [machine-level contrasts](transfer/panel/contrasts.csv) cover two coupons and five methods. The [supplemental lock](transfer/supplement/fresh.lock.json) adds a fresh agent on those same tasks. Its [trials](transfer/supplement/trials.csv) include the 192 additional point predictions and common eligibility checks for all six computational methods. These are rescoring comparisons on one panel. All methods refuse the 48 shifted cases under the selected coupon's export rule. See [method provenance](transfer/METHODS.md) and [matched results](transfer/supplement/summary.csv).
 
 **Keep scalar as the physical reference.** Investigate a richer model if repeatable structured misses exceed instrument bounds on at least two printers. Require ≥10 percentage points more assigned success overall and on at least three of four printers, ≥20% lower complete-pair error, no higher refusal or qualification-failure rate, ≤10% extra labor and waste, and confirmation in a fresh cohort.
+
+### Which requests changed?
+
+Compare two policies without running the search. The default compares Fresh with Scalar on the expanded coupon. Every cell reads in that order. **PM** means Fresh passed and Scalar missed. **RR** means both refused.
+
+![Simulated export decisions on the expanded coupon. Fresh and Scalar both pass 44 assignments and both refuse 48. Only Fresh passes the medium requests on H01 and H05 lot one and the firm requests on both H03 lots.](transfer/paired.svg)
+
+Fresh gains four passes on three of the twelve virtual printers. On the six shifted printers **all 48 requests are refused**, including 41 that passed under point scoring for Fresh. Its 3.93% mean export error describes only the 48 attempted targets. Fresh and Direct have identical export outcomes on this coupon, even though their point pass counts differ.
+
+~~~sh
+python3.13 compare.py
+python3.13 compare.py fresh --against direct --group shift
+python3.13 compare.py bounded --against scalar --coupon original --json
+python3.13 compare.py --svg
+~~~
+
+The [reader](compare.py) checks the two released outcome files against their recorded SHA-256 values and matches by coupon, virtual printer, lot and request. Run it on a clean copy if a file differs. These byte checks catch drift. Use the full replay below to regenerate results from the source. The JSON includes every matched assignment, with each pair in command order. Errors are fractions of the requested peak. A refused target has a null error. Both shared means use only the assignments where both policies attempted a target.
+
+The comparison follows [blocking by common conditions](https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm) and separates [acceptance from conditional error](https://proceedings.mlr.press/v97/geifman19a.html). Requests repeat within printers. These descriptive counts cannot establish physical transfer or an independent replication.
 
 ## Reproduce the research
 
