@@ -1,0 +1,409 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="702" viewBox="0 0 620 702" role="img" aria-labelledby="title desc">
+<title id="title">Fresh 48  /  Scalar 44</title><desc id="desc">Paired export passes on 96 simulated assignments. Only Fresh passed 4. Only Scalar passed 0.</desc>
+<rect width="100%" height="100%" fill="#f7faf9"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="22" y="35" font-size="20" font-weight="700" fill="#006b66" text-anchor="start">SIMULATION   /   EXPANDED   /   ALL</text>
+<text x="22" y="82" font-size="38" font-weight="700" fill="#102f40" text-anchor="start">Fresh 48  /  Scalar 44</text>
+<text x="22" y="116" font-size="24" font-weight="400" fill="#395869" text-anchor="start">Export passes on the same 96 assignments</text>
+<text x="22" y="158" font-size="21" font-weight="400" fill="#395869" text-anchor="start">Printer</text>
+<text x="209" y="158" font-size="22" font-weight="700" fill="#395869" text-anchor="middle">Lot 1</text>
+<text x="474" y="158" font-size="22" font-weight="700" fill="#395869" text-anchor="middle">Lot 2</text>
+<text x="22" y="195" font-size="21" font-weight="700" fill="#395869" text-anchor="start">H01</text>
+<g><title>H01-L1 · fine · Fresh pass, Scalar pass</title>
+<rect x="88" y="172" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="116" y="196" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H01-L1 · medium · Fresh pass, Scalar miss</title>
+<rect x="150" y="172" width="56" height="33" rx="4" fill="#af3f13"/>
+<text x="178" y="196" font-size="22" font-weight="700" fill="white" text-anchor="middle">PM</text>
+</g>
+<g><title>H01-L1 · firm · Fresh pass, Scalar pass</title>
+<rect x="212" y="172" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="240" y="196" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H01-L1 · wide · Fresh pass, Scalar pass</title>
+<rect x="274" y="172" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="302" y="196" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H01-L2 · fine · Fresh pass, Scalar pass</title>
+<rect x="353" y="172" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="381" y="196" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H01-L2 · medium · Fresh pass, Scalar pass</title>
+<rect x="415" y="172" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="443" y="196" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H01-L2 · firm · Fresh pass, Scalar pass</title>
+<rect x="477" y="172" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="505" y="196" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H01-L2 · wide · Fresh pass, Scalar pass</title>
+<rect x="539" y="172" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="567" y="196" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<text x="22" y="233" font-size="21" font-weight="700" fill="#395869" text-anchor="start">H02</text>
+<g><title>H02-L1 · fine · Fresh pass, Scalar pass</title>
+<rect x="88" y="210" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="116" y="234" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H02-L1 · medium · Fresh pass, Scalar pass</title>
+<rect x="150" y="210" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="178" y="234" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H02-L1 · firm · Fresh pass, Scalar pass</title>
+<rect x="212" y="210" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="240" y="234" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H02-L1 · wide · Fresh pass, Scalar pass</title>
+<rect x="274" y="210" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="302" y="234" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H02-L2 · fine · Fresh pass, Scalar pass</title>
+<rect x="353" y="210" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="381" y="234" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H02-L2 · medium · Fresh pass, Scalar pass</title>
+<rect x="415" y="210" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="443" y="234" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H02-L2 · firm · Fresh pass, Scalar pass</title>
+<rect x="477" y="210" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="505" y="234" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H02-L2 · wide · Fresh pass, Scalar pass</title>
+<rect x="539" y="210" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="567" y="234" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<text x="22" y="271" font-size="21" font-weight="700" fill="#395869" text-anchor="start">H03</text>
+<g><title>H03-L1 · fine · Fresh pass, Scalar pass</title>
+<rect x="88" y="248" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="116" y="272" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H03-L1 · medium · Fresh pass, Scalar pass</title>
+<rect x="150" y="248" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="178" y="272" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H03-L1 · firm · Fresh pass, Scalar miss</title>
+<rect x="212" y="248" width="56" height="33" rx="4" fill="#af3f13"/>
+<text x="240" y="272" font-size="22" font-weight="700" fill="white" text-anchor="middle">PM</text>
+</g>
+<g><title>H03-L1 · wide · Fresh pass, Scalar pass</title>
+<rect x="274" y="248" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="302" y="272" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H03-L2 · fine · Fresh pass, Scalar pass</title>
+<rect x="353" y="248" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="381" y="272" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H03-L2 · medium · Fresh pass, Scalar pass</title>
+<rect x="415" y="248" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="443" y="272" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H03-L2 · firm · Fresh pass, Scalar miss</title>
+<rect x="477" y="248" width="56" height="33" rx="4" fill="#af3f13"/>
+<text x="505" y="272" font-size="22" font-weight="700" fill="white" text-anchor="middle">PM</text>
+</g>
+<g><title>H03-L2 · wide · Fresh pass, Scalar pass</title>
+<rect x="539" y="248" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="567" y="272" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<text x="22" y="309" font-size="21" font-weight="700" fill="#395869" text-anchor="start">H04</text>
+<g><title>H04-L1 · fine · Fresh pass, Scalar pass</title>
+<rect x="88" y="286" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="116" y="310" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H04-L1 · medium · Fresh pass, Scalar pass</title>
+<rect x="150" y="286" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="178" y="310" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H04-L1 · firm · Fresh pass, Scalar pass</title>
+<rect x="212" y="286" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="240" y="310" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H04-L1 · wide · Fresh pass, Scalar pass</title>
+<rect x="274" y="286" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="302" y="310" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H04-L2 · fine · Fresh pass, Scalar pass</title>
+<rect x="353" y="286" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="381" y="310" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H04-L2 · medium · Fresh pass, Scalar pass</title>
+<rect x="415" y="286" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="443" y="310" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H04-L2 · firm · Fresh pass, Scalar pass</title>
+<rect x="477" y="286" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="505" y="310" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H04-L2 · wide · Fresh pass, Scalar pass</title>
+<rect x="539" y="286" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="567" y="310" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<text x="22" y="347" font-size="21" font-weight="700" fill="#395869" text-anchor="start">H05</text>
+<g><title>H05-L1 · fine · Fresh pass, Scalar pass</title>
+<rect x="88" y="324" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="116" y="348" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H05-L1 · medium · Fresh pass, Scalar miss</title>
+<rect x="150" y="324" width="56" height="33" rx="4" fill="#af3f13"/>
+<text x="178" y="348" font-size="22" font-weight="700" fill="white" text-anchor="middle">PM</text>
+</g>
+<g><title>H05-L1 · firm · Fresh pass, Scalar pass</title>
+<rect x="212" y="324" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="240" y="348" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H05-L1 · wide · Fresh pass, Scalar pass</title>
+<rect x="274" y="324" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="302" y="348" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H05-L2 · fine · Fresh pass, Scalar pass</title>
+<rect x="353" y="324" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="381" y="348" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H05-L2 · medium · Fresh pass, Scalar pass</title>
+<rect x="415" y="324" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="443" y="348" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H05-L2 · firm · Fresh pass, Scalar pass</title>
+<rect x="477" y="324" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="505" y="348" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H05-L2 · wide · Fresh pass, Scalar pass</title>
+<rect x="539" y="324" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="567" y="348" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<text x="22" y="385" font-size="21" font-weight="700" fill="#395869" text-anchor="start">H06</text>
+<g><title>H06-L1 · fine · Fresh pass, Scalar pass</title>
+<rect x="88" y="362" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="116" y="386" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H06-L1 · medium · Fresh pass, Scalar pass</title>
+<rect x="150" y="362" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="178" y="386" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H06-L1 · firm · Fresh pass, Scalar pass</title>
+<rect x="212" y="362" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="240" y="386" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H06-L1 · wide · Fresh pass, Scalar pass</title>
+<rect x="274" y="362" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="302" y="386" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H06-L2 · fine · Fresh pass, Scalar pass</title>
+<rect x="353" y="362" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="381" y="386" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H06-L2 · medium · Fresh pass, Scalar pass</title>
+<rect x="415" y="362" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="443" y="386" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H06-L2 · firm · Fresh pass, Scalar pass</title>
+<rect x="477" y="362" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="505" y="386" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<g><title>H06-L2 · wide · Fresh pass, Scalar pass</title>
+<rect x="539" y="362" width="56" height="33" rx="4" fill="#006b66"/>
+<text x="567" y="386" font-size="22" font-weight="700" fill="white" text-anchor="middle">PP</text>
+</g>
+<text x="22" y="423" font-size="21" font-weight="700" fill="#395869" text-anchor="start">H07</text>
+<g><title>H07-L1 · fine · Fresh refused, Scalar refused</title>
+<rect x="88" y="400" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="116" y="424" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H07-L1 · medium · Fresh refused, Scalar refused</title>
+<rect x="150" y="400" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="178" y="424" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H07-L1 · firm · Fresh refused, Scalar refused</title>
+<rect x="212" y="400" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="240" y="424" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H07-L1 · wide · Fresh refused, Scalar refused</title>
+<rect x="274" y="400" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="302" y="424" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H07-L2 · fine · Fresh refused, Scalar refused</title>
+<rect x="353" y="400" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="381" y="424" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H07-L2 · medium · Fresh refused, Scalar refused</title>
+<rect x="415" y="400" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="443" y="424" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H07-L2 · firm · Fresh refused, Scalar refused</title>
+<rect x="477" y="400" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="505" y="424" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H07-L2 · wide · Fresh refused, Scalar refused</title>
+<rect x="539" y="400" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="567" y="424" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<text x="22" y="461" font-size="21" font-weight="700" fill="#395869" text-anchor="start">H08</text>
+<g><title>H08-L1 · fine · Fresh refused, Scalar refused</title>
+<rect x="88" y="438" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="116" y="462" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H08-L1 · medium · Fresh refused, Scalar refused</title>
+<rect x="150" y="438" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="178" y="462" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H08-L1 · firm · Fresh refused, Scalar refused</title>
+<rect x="212" y="438" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="240" y="462" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H08-L1 · wide · Fresh refused, Scalar refused</title>
+<rect x="274" y="438" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="302" y="462" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H08-L2 · fine · Fresh refused, Scalar refused</title>
+<rect x="353" y="438" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="381" y="462" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H08-L2 · medium · Fresh refused, Scalar refused</title>
+<rect x="415" y="438" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="443" y="462" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H08-L2 · firm · Fresh refused, Scalar refused</title>
+<rect x="477" y="438" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="505" y="462" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H08-L2 · wide · Fresh refused, Scalar refused</title>
+<rect x="539" y="438" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="567" y="462" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<text x="22" y="499" font-size="21" font-weight="700" fill="#395869" text-anchor="start">H09</text>
+<g><title>H09-L1 · fine · Fresh refused, Scalar refused</title>
+<rect x="88" y="476" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="116" y="500" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H09-L1 · medium · Fresh refused, Scalar refused</title>
+<rect x="150" y="476" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="178" y="500" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H09-L1 · firm · Fresh refused, Scalar refused</title>
+<rect x="212" y="476" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="240" y="500" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H09-L1 · wide · Fresh refused, Scalar refused</title>
+<rect x="274" y="476" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="302" y="500" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H09-L2 · fine · Fresh refused, Scalar refused</title>
+<rect x="353" y="476" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="381" y="500" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H09-L2 · medium · Fresh refused, Scalar refused</title>
+<rect x="415" y="476" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="443" y="500" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H09-L2 · firm · Fresh refused, Scalar refused</title>
+<rect x="477" y="476" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="505" y="500" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H09-L2 · wide · Fresh refused, Scalar refused</title>
+<rect x="539" y="476" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="567" y="500" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<text x="22" y="537" font-size="21" font-weight="700" fill="#395869" text-anchor="start">H10</text>
+<g><title>H10-L1 · fine · Fresh refused, Scalar refused</title>
+<rect x="88" y="514" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="116" y="538" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H10-L1 · medium · Fresh refused, Scalar refused</title>
+<rect x="150" y="514" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="178" y="538" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H10-L1 · firm · Fresh refused, Scalar refused</title>
+<rect x="212" y="514" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="240" y="538" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H10-L1 · wide · Fresh refused, Scalar refused</title>
+<rect x="274" y="514" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="302" y="538" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H10-L2 · fine · Fresh refused, Scalar refused</title>
+<rect x="353" y="514" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="381" y="538" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H10-L2 · medium · Fresh refused, Scalar refused</title>
+<rect x="415" y="514" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="443" y="538" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H10-L2 · firm · Fresh refused, Scalar refused</title>
+<rect x="477" y="514" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="505" y="538" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H10-L2 · wide · Fresh refused, Scalar refused</title>
+<rect x="539" y="514" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="567" y="538" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<text x="22" y="575" font-size="21" font-weight="700" fill="#395869" text-anchor="start">H11</text>
+<g><title>H11-L1 · fine · Fresh refused, Scalar refused</title>
+<rect x="88" y="552" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="116" y="576" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H11-L1 · medium · Fresh refused, Scalar refused</title>
+<rect x="150" y="552" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="178" y="576" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H11-L1 · firm · Fresh refused, Scalar refused</title>
+<rect x="212" y="552" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="240" y="576" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H11-L1 · wide · Fresh refused, Scalar refused</title>
+<rect x="274" y="552" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="302" y="576" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H11-L2 · fine · Fresh refused, Scalar refused</title>
+<rect x="353" y="552" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="381" y="576" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H11-L2 · medium · Fresh refused, Scalar refused</title>
+<rect x="415" y="552" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="443" y="576" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H11-L2 · firm · Fresh refused, Scalar refused</title>
+<rect x="477" y="552" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="505" y="576" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H11-L2 · wide · Fresh refused, Scalar refused</title>
+<rect x="539" y="552" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="567" y="576" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<text x="22" y="613" font-size="21" font-weight="700" fill="#395869" text-anchor="start">H12</text>
+<g><title>H12-L1 · fine · Fresh refused, Scalar refused</title>
+<rect x="88" y="590" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="116" y="614" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H12-L1 · medium · Fresh refused, Scalar refused</title>
+<rect x="150" y="590" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="178" y="614" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H12-L1 · firm · Fresh refused, Scalar refused</title>
+<rect x="212" y="590" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="240" y="614" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H12-L1 · wide · Fresh refused, Scalar refused</title>
+<rect x="274" y="590" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="302" y="614" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H12-L2 · fine · Fresh refused, Scalar refused</title>
+<rect x="353" y="590" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="381" y="614" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H12-L2 · medium · Fresh refused, Scalar refused</title>
+<rect x="415" y="590" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="443" y="614" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H12-L2 · firm · Fresh refused, Scalar refused</title>
+<rect x="477" y="590" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="505" y="614" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<g><title>H12-L2 · wide · Fresh refused, Scalar refused</title>
+<rect x="539" y="590" width="56" height="33" rx="4" fill="#e0e9ed"/>
+<text x="567" y="614" font-size="22" font-weight="700" fill="#102f40" text-anchor="middle">RR</text>
+</g>
+<text x="22" y="653" font-size="22" font-weight="400" fill="#102f40" text-anchor="start">Each lot in order · Fine, Medium, Firm, Wide</text>
+<text x="22" y="685" font-size="21" font-weight="400" fill="#395869" text-anchor="start">P pass    M miss    R refused    ·    Orange pairs differ</text>
+</g></svg>

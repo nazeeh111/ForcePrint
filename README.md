@@ -94,6 +94,25 @@ The [original forecast lock](transfer/panel/forecasts.json), [960 outcomes](tran
 
 **Keep scalar as the physical reference.** Investigate a richer model if repeatable structured misses exceed instrument bounds on at least two printers. Require ≥10 percentage points more assigned success overall and on at least three of four printers, ≥20% lower complete-pair error, no higher refusal or qualification-failure rate, ≤10% extra labor and waste, and confirmation in a fresh cohort.
 
+### Which requests changed?
+
+Compare two policies without running the search. The default compares Fresh with Scalar on the expanded coupon. Every cell reads in that order. **PM** means Fresh passed and Scalar missed. **RR** means both refused.
+
+![Simulated export decisions on the expanded coupon. Fresh and Scalar both pass 44 assignments and both refuse 48. Only Fresh passes the medium requests on H01 and H05 lot one and the firm requests on both H03 lots.](transfer/paired.svg)
+
+Fresh gains four passes on three of the twelve virtual printers. On the six shifted printers **all 48 requests are refused**, including 41 that passed under point scoring for Fresh. Its 3.93% mean export error describes only the 48 attempted targets. Fresh and Direct have identical export outcomes on this coupon, even though their point pass counts differ.
+
+~~~sh
+python3.13 compare.py
+python3.13 compare.py fresh --against direct --group shift
+python3.13 compare.py bounded --against scalar --coupon original --json
+python3.13 compare.py --svg
+~~~
+
+The [reader](compare.py) checks the two released outcome files against their recorded SHA-256 values and matches by coupon, virtual printer, lot and request. Run it on a clean copy if a file differs. These byte checks catch drift. Use the full replay below to regenerate results from the source. The JSON includes every matched assignment, with each pair in command order. Errors are fractions of the requested peak. A refused target has a null error. Both shared means use only the assignments where both policies attempted a target.
+
+The comparison follows [blocking by common conditions](https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm) and separates [acceptance from conditional error](https://proceedings.mlr.press/v97/geifman19a.html). Requests repeat within printers. These descriptive counts cannot establish physical transfer or an independent replication.
+
 ## Reproduce the research
 
 ~~~sh
