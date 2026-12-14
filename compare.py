@@ -113,6 +113,7 @@ def report(data):
               f"{row['export_pass']:>14}{row['export_miss']:>7}{row['refused']:>10}"
               f"{percent(row['mean_error']):>16}")
     a, b = data['methods']
+    print('A miss is a failed attempt. Refusals also count against assigned success.')
     print('Withheld counts point passes refused at export. Attempt error excludes refusals.')
     for name, row in zip(data['methods'], data['results']):
         for reason, count in row['refusal_reasons'].items():
